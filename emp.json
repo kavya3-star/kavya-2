@@ -1,0 +1,37 @@
+[
+    {
+      "empname": "Alex",
+      "age": 45,
+      "city": "Namakkal",
+      "state": "Tamilnadu",
+      "country": "India"
+    },
+    {
+      "empname": "Kavya",
+      "age": 23,
+      "city": "Salem",
+      "state": "Tamilnadu",
+      "country": "India"
+    },
+    {
+      "empname": "Ram",
+      "age": 33,
+      "city": "Karur",
+      "state": "Tamilnadu",
+      "country": "India"
+    },
+    {
+      "empname": "Priya",
+      "age": 42,
+      "city": "Erode",
+      "state": "Tamilnadu",
+      "country": "India"
+    },
+    { 
+      "empname": "Kayal",
+      "age": 28,
+      "city": "Theni",
+      "state": "Tamilnadu",
+      "country": "India"
+    }
+  ]
