@@ -1,45 +1,7 @@
 [
-    {
-      "empname": "Alex",
-      "age": 45,
-      "city": "Namakkal",
-      "state": "Tamilnadu",
-      "country": "India",
-      "image":"https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/arapali.jpg
-"
-    },
-    {
-      "empname": "Kavya",
-      "age": 23,
-      "city": "Salem",
-      "state": "Tamilnadu",
-      "country": "India",
-      "image":"https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/duck.jpg"
-    },
-    {
-      "empname": "Ram",
-      "age": 33,
-      "city": "Karur",
-      "state": "Tamilnadu",
-      "country": "India",
-      "image":"https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/classic.jpg
-"
-    },
-    {
-      "empname": "Priya",
-      "age": 42,
-      "city": "Erode",
-      "state": "Tamilnadu",
-      "country": "India",
-      "image":"https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/best.jpg"
-    },
-    { 
-      "empname": "Kayal",
-      "age": 28,
-      "city": "Theni",
-      "state": "Tamilnadu",
-      "country": "India",
-      "image":"https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/excel.jpg
-"
-    }
-  ]
+  {"empname": "Alex", "age": 45, "city": "Namakkal", "state": "Tamilnadu", "country": "India", "image": "https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/arapali.jpg"},
+  {"empname": "Kavya", "age": 23, "city": "Salem", "state": "Tamilnadu", "country": "India", "image": "https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/duck.jpg"},
+  {"empname": "Ram", "age": 33, "city": "Karur", "state": "Tamilnadu", "country": "India", "image": "https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/classic.jpg"},
+  {"empname": "Priya", "age": 42, "city": "Erode", "state": "Tamilnadu", "country": "India", "image": "https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/best.jpg"},
+  {"empname": "Kayal", "age": 28, "city": "Theni", "state": "Tamilnadu", "country": "India", "image": "https://raw.githubusercontent.com/kavya3-star/kavya-2/refs/heads/main/excel.jpg"}
+]
