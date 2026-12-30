@@ -5,7 +5,7 @@
       "email": "arun@gmail.com",
       "phone": "9876543210",
       "course": "Python Full Stack",
-      "fee": 25000,
+      "fee": 25000
     },
     {
       "id": 2,
@@ -13,7 +13,7 @@
       "email": "priya@gmail.com",
       "phone": "9876543211",
       "course": "Data Science",
-      "fee": 30000,
+      "fee": 30000
     },
     {
       "id": 3,
@@ -21,7 +21,7 @@
       "email": "karthik@gmail.com",
       "phone": "9876543212",
       "course": "Java Full Stack",
-      "fee": 28000,
+      "fee": 28000
     },
     {
       "id": 4,
@@ -29,7 +29,7 @@
       "email": "saran@gmail.com",
       "phone": "9967907867",
       "course": "Java Full Stack",
-      "fee": 45000,
+      "fee": 45000
     },
     {
       "id": 4,
@@ -37,6 +37,6 @@
       "email": "anu@gmail.com",
       "phone": "9967904857",
       "course": "Python Full Stack",
-      "fee": 40000,
+      "fee": 40000
     }
   ]
